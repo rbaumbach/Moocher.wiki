@@ -3,7 +3,7 @@
 Moocher Version:
 
 1. Bump version in project file (both project and target)
-2. Bump version in `Moocher`
+2. Bump version in `Moocher.podspec`
 3. Bump version for SPM in `README.md`
 
 ## Optional
