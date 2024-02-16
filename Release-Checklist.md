@@ -8,6 +8,11 @@ Moocher Version:
 
 ## Optional
 
+Dependencies
+
+1. Update `spec.dependency 'Capsule'` version in `Moocher.podspec`
+2. Update `Capsule` `from` version in `Package.swift`
+
 iOS Deployment Target
 
 1. Update `iOS Deployment Target` in project file
